@@ -4,7 +4,7 @@ date: 2026-04-18
 draft: false
 ---
 
-**Chief Technology Officer, [SchoolMe](https://schoolme.me)**
+**Head of Technology, [SchoolMe](https://schoolme.me)**
 Researcher, Department of Surgery, [Vanderbilt University Medical Center](https://www.vumc.org/)
 
 [ORCID: 0000-0003-1503-2163](https://orcid.org/0000-0003-1503-2163) • [LinkedIn](https://www.linkedin.com/in/adria-abella-villafranca-4a1071120/)
@@ -15,7 +15,7 @@ Researcher, Department of Surgery, [Vanderbilt University Medical Center](https:
 
 Adria Abella Villafranca is a mechanical engineer and the technical lead behind SchoolMe's AI-powered medical education platform. Before moving into full-time startup leadership, Adria spent six years as Data Warehouse Administrator at the [UAMS Institute for Digital Health & Innovation](https://idhi.uams.edu/), where he built and maintained the research data infrastructure that powered dozens of peer-reviewed studies and multiple patents in waveform analysis, surgical informatics, and medical device development.
 
-He now serves as a Researcher in the Department of Surgery at VUMC, supporting translational informatics and medical device programs alongside his role as CTO of SchoolMe.
+He now serves as a Researcher in the Department of Surgery at VUMC, supporting translational informatics and medical device programs alongside his role as Head of Technology at SchoolMe.
 
 ---
 

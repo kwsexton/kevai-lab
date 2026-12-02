@@ -15,8 +15,8 @@ AI-powered adaptive learning platform for medical education. Licensed from VUMC.
 
 **Leadership:**
 - [Kevin W. Sexton, MD, FACS](/team/kevin-sexton/) — CEO & Co-Founder
-- [Keith L. Obstein, MD, MPH](/team/keith-obstein/) — Chief Medical Education Officer & Board Chairman
-- [Adria Abella Villafranca](/team/adria-abella-villafranca/) — Chief Technology Officer
+- [Keith L. Obstein, MD, MPH](/team/keith-obstein/) — Head of Education & Board Chairman
+- [Adria Abella Villafranca](/team/adria-abella-villafranca/) — Head of Technology
 - Jonathan Barnes — Head of Business Development
 - Deb Sexton — Controller
 - Cara Sanders — Head of Administration
