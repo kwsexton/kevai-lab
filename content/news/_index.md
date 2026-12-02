@@ -8,16 +8,23 @@ Recent highlights from the KEV.AI Lab and its members.
 
 ---
 
+## Upcoming
+
+### February 2027 — Keynote, Digital Health Summit 2027
+Kev Sexton delivers the keynote at the inaugural [Digital Health Summit 2027](https://learntelehealth.org/dhs27/) in Nashville on February 23, hosted by four regional Telehealth Resource Centers.
+
+---
+
 ## 2026
 
+### November 2026 — SchoolMe Launches
+SchoolMe, the lab's spin-out for AI-powered medical education, launched publicly on November 17. Learn more at [schoolme.me](https://schoolme.me).
+
+### November 2026 — UKHCI Summit Fireside Panel
+Kev Sexton joins the opening fireside panel at the inaugural UK HealthCare Innovation (UKHCI) Summit on November 5, on how health systems can test and scale innovation.
+
 ### April 2026 — SchoolMe Places 2nd at Discover AI Demo Competition
-Annika Coleman and Logan Pasquariello presented SchoolMe at the Vanderbilt VALIANT Discover AI 2026 Demo Competition — placing **2nd place** and earning a Certificate of Achievement from VALIANT Director Bennett Landman. [Full story and photos →](/news/discover-ai-2026/)
-
-### May 2026 — AMCAIM Podcast Appearance
-Kev Sexton joins Dr. Mel Speisman on the AMCAIM podcast to discuss AI in medical education and the SchoolMe platform.
-
-### April 2026 — SUS Membership Application (forthcoming)
-Kev plans to apply to the [Society of University Surgeons](https://www.susweb.org/) when membership applications open in May 2026.
+Annika Coleman and Logan Pasquariello presented SchoolMe at the Vanderbilt Lab for Immersive AI Translation (VALIANT) Discover AI 2026 Demo Competition, placing **2nd** and earning a Certificate of Achievement. [Full story and photos →](/news/discover-ai-2026/)
 
 ### March 2026 — SAGES Annual Meeting
 Lab members present at [SAGES](https://www.sages.org/) in Tampa, including "Smart and Safe: Bringing AI on Board" (invited, K. Sexton).
@@ -51,7 +58,7 @@ Kev Sexton delivers invited talk on "Wearables for dehydration and hemorrhage."
 ## 2024
 
 ### Highlights
-- **October 2024** — K. Sexton joins Vanderbilt as Helen and Nicholas Abumrad Director, Vice Chair for Innovation.
+- **October 2024** — K. Sexton joins Vanderbilt as the inaugural Helen and Nicholas Abumrad Director of Innovation and Vice Chair for Innovation.
 - **September 2024** — ARPA-H award officially begins.
 - **NIH T32 TR004918** (HSIE Training Program) renewed — $948K, PI: K. Sexton.
 - K. Obstein named **Assistant Dean for Simulation in Medical Education** and Director of [CELA](https://medschool.vanderbilt.edu/).
@@ -64,7 +71,6 @@ Kev Sexton delivers invited talk on "Wearables for dehydration and hemorrhage."
 *This section will be populated as coverage accumulates. For media inquiries, see the [Contact page](/contact/).*
 
 ### Podcasts
-- AMCAIM Podcast (upcoming May 2026)
 - BioVentures Podcast (recorded)
 
 ### Articles & Interviews

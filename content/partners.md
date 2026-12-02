@@ -8,7 +8,7 @@ The KEV.AI Lab works across industry, academia, federal agencies, and medical so
 
 ---
 
-## Portfolio Companies & Spin-Outs
+## Spin-Outs & Research Collaborations
 
 ### [SchoolMe](https://schoolme.me)
 AI-powered adaptive learning platform for medical education. Licensed from VUMC. The translational outlet for the lab's AI-in-education research.
@@ -17,13 +17,13 @@ AI-powered adaptive learning platform for medical education. Licensed from VUMC.
 - [Kevin W. Sexton, MD, FACS](/team/kevin-sexton/) — CEO & Co-Founder
 - [Keith L. Obstein, MD, MPH](/team/keith-obstein/) — Chief Medical Education Officer & Board Chairman
 - [Adria Abella Villafranca](/team/adria-abella-villafranca/) — Chief Technology Officer
-- Jonathan Barnes — Fractional Chief Revenue Officer (via [WorkHeartily](https://www.workheartily.com/))
+- Jonathan Barnes — Head of Business Development
 - Deb Sexton — Controller
-- Cara Sanders — Director of Administration
+- Cara Sanders — Head of Administration
 - Catherine Corless — VP Regulatory & Compliance
 
 ### BRIM Analytics
-ARPA-H-funded AI chart abstraction platform. Lab Co-Investigator leadership on AI-guided registry abstraction.
+Research collaboration. ARPA-H-funded AI chart abstraction platform; K. Sexton is a Co-Investigator on the ARPA-H award.
 
 - Principal Investigator: [Daniel Fabbri, PhD](https://www.vumc.org/dbmi/person/daniel-fabbri-phd) (VUMC DBMI)
 

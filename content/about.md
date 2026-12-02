@@ -48,7 +48,7 @@ KEV.AI exists to close that gap — not as critics from the sidelines, but as bu
 
 ## Lab Leadership
 
-**[Kevin W. Sexton, MD, FACS](/team/kevin-sexton/)** — Director. Helen and Nicholas Abumrad Director, Vice Chair for Innovation, Section of Surgical Sciences. Professor of Surgery and Biomedical Informatics.
+**[Kevin W. Sexton, MD, FACS](/team/kevin-sexton/)** — Director. Inaugural Helen and Nicholas Abumrad Director of Innovation and Vice Chair for Innovation, Department of Surgery. Professor of Surgery and Biomedical Informatics.
 
 Also see the [full team →](/team/)
 

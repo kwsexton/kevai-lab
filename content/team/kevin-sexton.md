@@ -6,8 +6,9 @@ draft: false
 
 **Director, KEV.AI Lab**
 Professor of Surgery and Biomedical Informatics, [Vanderbilt University Medical Center](https://www.vumc.org/)
-Helen and Nicholas Abumrad Director | Vice Chair for Innovation, [Section of Surgical Sciences](https://www.vumc.org/surgical-sciences/)
+Inaugural Helen and Nicholas Abumrad Director of Innovation | Vice Chair for Innovation, Department of Surgery, [VUMC](https://www.vumc.org/surgical-sciences/)
 CEO & Co-Founder, [SchoolMe](https://schoolme.me)
+Head of Clinical Informatics, [Arbizal](https://arbizal.com)
 
 kevin.sexton@vumc.org • [LinkedIn](https://www.linkedin.com/in/kwsexton/) • [ORCID](https://orcid.org/0000-0002-1460-9867) • [Google Scholar](https://scholar.google.com/citations?user=5xh98oIAAAAJ&hl=en&inst=747703087653483262) • [Substack](https://substack.com/@kevinsexton)
 
@@ -15,9 +16,9 @@ kevin.sexton@vumc.org • [LinkedIn](https://www.linkedin.com/in/kwsexton/) • 
 
 ## Bio
 
-Kevin Sexton is a trauma and acute care surgeon, board-certified clinical informaticist, and healthcare AI entrepreneur. He directs the KEV.AI Lab at VUMC, where he leads research at the intersection of surgery, clinical informatics, and artificial intelligence, and serves as Vice Chair for Innovation in the Section of Surgical Sciences.
+Kevin Sexton is a trauma and acute care surgeon, board-certified clinical informaticist, and healthcare AI entrepreneur. He directs the KEV.AI Lab at VUMC, where he leads research at the intersection of surgery, clinical informatics, and artificial intelligence, and serves as Vice Chair for Innovation in the Department of Surgery.
 
-As CEO of SchoolMe, he builds adaptive AI-powered learning platforms for medical education, currently deployed with partners including [ChenMed](https://www.chenmed.com/). SchoolMe is licensed from VUMC and is the translational outlet for the lab's AI-in-education research.
+As CEO of SchoolMe, he builds adaptive AI-powered learning platforms for medical education. SchoolMe is licensed from VUMC and is the translational outlet for the lab's AI-in-education research.
 
 Kev moved to Vanderbilt in October 2024 to scale this work at one of the top academic medical centers in the United States. Before VUMC, he served as Associate Chief Medical Informatics Officer at the [University of Arkansas for Medical Sciences](https://uams.edu/), where his portfolio covered innovation, research, entrepreneurship, and all enterprise EMR integrations and software negotiations — including Doximity's first Epic Dialer integration. He subsequently served as President and Director of [BioVentures LLC](https://bioventures.uams.edu/), the UAMS technology transfer office.
 
@@ -29,7 +30,7 @@ Kev has a track record of building and exiting deep-tech healthcare companies:
 
 - **[CredenceHealth](https://www.prnewswire.com/news-releases/midas-healthcare-solutions-acquires-credencehealth-215195041.html)** — Predictive software for surgical complications. Commercialized as Midas+ Live™, acquired by [Xerox/ACS](https://www.news.xerox.com/).
 - **Venous Waveform Monitoring** — Novel peripheral venous pressure monitoring technology. Licensed to [Baxter International](https://www.baxter.com/).
-- **[SchoolMe](https://schoolme.me)** — AI-powered adaptive learning for medical education. Active enterprise partnerships with ChenMed; additional partnerships in development.
+- **[SchoolMe](https://schoolme.me)** — AI-powered adaptive learning for medical education.
 
 Named inventor on **17 issued and pending patents** spanning medical devices, digital health, and AI. [Patent portfolio on Lens.org](https://www.lens.org/lens/search/patent/list?q=kevin+sexton).
 
