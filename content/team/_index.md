@@ -12,7 +12,7 @@ The KEV.AI Lab brings together clinicians, engineers, and operators who build �
 
 - **[Kevin W. Sexton, MD, FACS](/team/kevin-sexton/)** — Director. Trauma surgeon, clinical informaticist, and healthcare AI entrepreneur. CEO & Co-Founder, SchoolMe. Professor of Surgery and Biomedical Informatics, VUMC.
 
-- **[Keith L. Obstein, MD, MPH](/team/keith-obstein/)** — Head of Education & Board Chairman, SchoolMe. Professor of Medicine and Mechanical Engineering, Vanderbilt. Director, STORM Lab and CELA.
+- **[Keith L. Obstein, MD, MPH](/team/keith-obstein/)** — Head of Education, SchoolMe. Professor of Medicine and Mechanical Engineering, Vanderbilt. Director, STORM Lab and CELA.
 
 - **[Carly M. Eckert, MD, PhD, MPH](/team/carly-eckert/)** — Assistant Research Professor of Surgery, VUMC. Adjunct Associate Professor, Duke Pratt School of Engineering. Head of Responsible AI, Avante.
 
