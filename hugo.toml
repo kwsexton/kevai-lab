@@ -2,15 +2,9 @@ baseURL = 'https://kev.ai/'
 languageCode = 'en-us'
 title = 'KEV.AI Lab'
 theme = 'PaperMod'
-paginate = 10
 
 [params]
   author = "Kevin W. Sexton, MD, FACS"
-
-  [params.label]
-    text = ""
-    icon = "img/logo.png"
-    iconHeight = 45
   description = "Knowledge Engineering & Validation for AI in Medicine — Vanderbilt University Medical Center"
   ShowReadingTime = false
   ShowShareButtons = false
@@ -20,9 +14,16 @@ paginate = 10
   disableThemeToggle = false
   defaultTheme = "auto"
 
+  [params.label]
+    icon = "img/logo.png"
+    iconHeight = 45
+
   [params.homeInfoParams]
     Title = "KEV.AI Lab"
     Content = "Knowledge Engineering & Validation for AI in medicine. We build the methods that make medical expertise computable — and trustworthy.\n\nBased in the [Section of Surgical Sciences](https://www.vumc.org/surgical-sciences/) and the [Department of Biomedical Informatics](https://www.vumc.org/dbmi/) at [Vanderbilt University Medical Center](https://www.vumc.org/)."
+
+[pagination]
+  pagerSize = 10
 
 [markup.goldmark.renderer]
   unsafe = true

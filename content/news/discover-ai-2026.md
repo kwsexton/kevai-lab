@@ -4,11 +4,9 @@ date: 2026-04-18
 draft: false
 ---
 
-SchoolMe earned **2nd place** at the [Vanderbilt VALIANT](https://www.vanderbilt.edu/vise/) Discover AI 2026 Demo Competition, presented by Annika Coleman and Logan Pasquariello.
+SchoolMe earned **2nd place** at the [Vanderbilt Lab for Immersive AI Translation (VALIANT)](https://www.vanderbilt.edu/valiant/) Discover AI 2026 Demo Competition, presented by Annika Coleman and Logan Pasquariello.
 
-The judges' citation:
-
-> *"SchoolMe brings the same sense of immediacy to medical education. By transforming continuing education into short, adaptive, case-based experiences, the platform meets clinicians where they are — delivering personalized learning that evolves with their needs while generating insights that scale across organizations."*
+SchoolMe turns continuing education into short, adaptive, case-based experiences. Learning is personalized to each clinician, and organizations get insight across their learners.
 
 ---
 
@@ -22,4 +20,4 @@ The judges' citation:
 
 ---
 
-The award was presented by Bennett Landman, VALIANT Director. SchoolMe is the KEV.AI Lab's translational platform for AI-powered medical education — [learn more about the project](/research/#schoolme).
+SchoolMe is the KEV.AI Lab's translational platform for AI-powered medical education — [learn more about the project](/research/#schoolme).
