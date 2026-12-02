@@ -62,4 +62,4 @@ Full list via [ORCID](https://orcid.org/0000-0003-1503-2163).
 
 ## Role in the KEV.AI Lab
 
-Adria leads the technical architecture of the lab's deployed AI systems — from SchoolMe's learning platform to the data pipelines underlying waveform analysis and medical device research. His combined background in mechanical engineering, signal processing, data infrastructure, and startup CTO work makes him the technical center of gravity for the lab's translational work.
+Adria leads the technical architecture of the lab's deployed AI systems — from SchoolMe's learning platform to the data pipelines underlying waveform analysis and medical device research. His combined background in mechanical engineering, signal processing, data infrastructure, and startup technology leadership makes him the technical center of gravity for the lab's translational work.
