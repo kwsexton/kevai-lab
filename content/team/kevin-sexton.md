@@ -9,7 +9,7 @@ Professor of Surgery and Biomedical Informatics, [Vanderbilt University Medical 
 Helen and Nicholas Abumrad Director | Vice Chair for Innovation, [Section of Surgical Sciences](https://www.vumc.org/surgical-sciences/)
 CEO & Co-Founder, [SchoolMe](https://schoolme.me)
 
-kevin.sexton@vumc.org • [LinkedIn](https://www.linkedin.com/in/kwsexton/) • [ORCID](https://orcid.org/0000-0002-1460-9867) • [Google Scholar](https://scholar.google.com/citations?user=5xh98oIAAAAJ&hl=en&inst=747703087653483262)
+kevin.sexton@vumc.org • [LinkedIn](https://www.linkedin.com/in/kwsexton/) • [ORCID](https://orcid.org/0000-0002-1460-9867) • [Google Scholar](https://scholar.google.com/citations?user=5xh98oIAAAAJ&hl=en&inst=747703087653483262) • [Substack](https://substack.com/@kevinsexton)
 
 ---
 
