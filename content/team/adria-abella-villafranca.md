@@ -1,5 +1,6 @@
 ---
 title: "Adria Abella Villafranca"
+description: "Adria Abella Villafranca: mechanical engineer and Head of Technology at SchoolMe."
 date: 2026-04-18
 draft: false
 ---
@@ -25,7 +26,7 @@ Adria is a **named inventor on multiple issued and pending patents** spanning di
 
 - **[Sound-based spirometer system](https://www.lens.org/lens/patent/113-243-266-329-318/main)** (WO 2022/150453 A1) — Co-inventor.
 - **[Immersive distraction therapy](https://www.lens.org/lens/patent/184-348-393-695-640/main)** (US 11,911,569 B2, issued 2024; plus US 2022/0031997 A1, US 2024/0189540 A1).
-- **Endotracheal tube cuff with integrated sensors** ([EP 4146315 A4](https://www.lens.org/), [US 2023/0191059 A1](https://www.lens.org/), [CN 115461106 A](https://www.lens.org/)) — Co-inventor on an international patent family for pediatric/neonatal airway devices.
+- **Endotracheal tube cuff with integrated sensors** (EP 4146315 A4, US 2023/0191059 A1, CN 115461106 A) — Co-inventor on an international patent family for pediatric/neonatal airway devices.
 - **Tracheal collar with integrated sensors** (WO 2023/220171 A1) — Co-inventor.
 - **[Attachment device for holding an auscultation device near a smart device](https://www.lens.org/lens/patent/054-418-787-488-027/main)** (WO 2021/163135 A1, US 2023/0050285 A1).
 

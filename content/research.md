@@ -1,101 +1,82 @@
 ---
 title: "Research"
+description: "KEV.AI Lab research programs, active projects, funding and partners: AI for medical education and AI-guided clinical data abstraction."
 date: 2026-04-18
+aliases: ["/partners/"]
 draft: false
 ---
 
-The KEV.AI Lab works across two interlocking research programs, united by a single commitment: making medical expertise computable and trustworthy.
+We run two research programs. Both ask the same question: does the AI still get it right when it leaves the lab?
 
 ---
 
-## Research Themes
+## Research programs
 
-### 1. AI for Medical Education
+### 1. AI for medical education
 
-Engineering AI tutors, simulators, and competency-based assessment systems that transmit clinical expertise at scale — and validating that what learners acquire actually matches what experts know.
+We build AI tutors, case-based simulations and competency assessments, and we test whether learners come away knowing what experts know.
 
-**Core questions:**
-- How can large language models be engineered into reliable, safe, pedagogically sound clinical tutors?
-- What evaluation frameworks move beyond "does it sound right" to "does it teach correctly"?
-- How do adaptive learning systems close competency gaps across the 17-million-strong healthcare workforce — not just physicians?
+**Questions we're working on:**
+- How do you make a large language model a reliable and safe clinical teacher?
+- How do you test whether an AI tutor *teaches correctly*, not just whether it sounds right?
+- How can adaptive learning close skill gaps for the whole healthcare workforce, not only physicians?
 
-### 2. Clinical Knowledge Extraction & Validation
+**A recent result:** an AI training tool for military surgical readiness, built on SchoolMe, showed strong agreement with damage-control resuscitation and surgery guidelines. The abstract placed in the top 10 at MS3 2026 and was accepted to *BMJ Military Health*. [Read more](/news/ms3-military-surgical-2026/)
 
-Building and validating AI pipelines that transform unstructured electronic health record data into research-grade evidence for registries, quality programs, and clinical trials.
+### 2. Clinical data extraction and validation
 
-**Core questions:**
-- How do we validate AI chart abstraction against expert human review at scale?
-- What ontologies and representational frameworks are needed for semantic interoperability in surgical and acute care?
-- How do we build auditable AI memory infrastructure for clinical trials and regulatory-grade research?
+We build and test AI that turns free-text medical records into data good enough for registries, quality programs and clinical trials. Responsible deployment, meaning governance, regulation and fit with real workflows, runs through both programs.
 
-### 3. Responsible Deployment & Governance
-
-Crosscutting both themes: the organizational, regulatory, and sociotechnical infrastructure required to deploy medical AI responsibly.
+**Questions we're working on:**
+- How do we check AI chart abstraction against expert human review, at scale?
+- What shared definitions (ontologies) do surgical and acute care need so data means the same thing across systems?
+- How do we make AI-assisted trial and registry work auditable enough for regulators?
 
 ---
 
-## Active Projects
+## Active projects
 
-### SchoolMe
+### SchoolMe {#schoolme}
 
-An AI-powered adaptive learning platform for medical education, built on foundation models and licensed from VUMC. SchoolMe operationalizes the lab's AI-in-education research as a commercial platform serving medical societies, health systems, and learners directly.
-
-- **Platform:** [schoolme.me](https://schoolme.me)
-- **Lab role:** Origin, research partner, and primary translational outlet for AI-in-education work.
+An AI-powered adaptive learning platform for medical education, licensed from VUMC. SchoolMe is the commercial home for the lab's education research and serves medical societies, health systems and individual learners. [schoolme.me](https://schoolme.me)
 
 ### BRIM Analytics {#brim-analytics}
 
-AI-guided chart abstraction for clinical registries, funded by [ARPA-H](https://arpa-h.gov/) (Democratized, AI-Guided Chart Abstraction Platform, RSO-ISO-5011-P; $1.98M; PI: [Daniel Fabbri](https://www.vumc.org/dbmi/person/daniel-fabbri-phd)). The BRIM platform is active across multiple clinical domains:
+AI-guided chart abstraction for clinical registries. This is a research collaboration funded by [ARPA-H](https://arpa-h.gov/) (Democratized, AI-Guided Chart Abstraction Platform, RSO-ISO-5011-P; $1.98M; PI: [Daniel Fabbri, PhD](https://www.vumc.org/dbmi/person/daniel-fabbri-phd); Co-I: K. Sexton). Current work spans:
 
-- Urology — VUMC Combined Prostate Biopsy Database
-- Hernia surgery — [ACHQC](https://achqc.org/) boolean variable validation
-- Biliary surgery — Wake Forest biliary registry collaboration
-- Organ procurement — [Tennessee Donor Services](https://www.dcids.org/) abstraction
-- VUMC revenue cycle CDI pilot (malnutrition, sepsis, AKI)
-- ARPA-H workstreams on OKRA and DAGCAP
+- Urology: VUMC Combined Prostate Biopsy Database
+- Hernia surgery: validating [ACHQC](https://achqc.org/) registry variables
+- Biliary surgery: Wake Forest biliary registry
+- Organ procurement: [Tennessee Donor Services](https://www.dcids.org/)
 
-**Lab role:** Co-Investigator leadership on AI-guided chart abstraction for clinical registries.
+### TIPTOE: Trauma Institutional Priorities and Teams for Outcome Efficacy
 
-### TIPTOE — Trauma Institutional Priorities and Teams for Outcome Efficacy
+[NIH/NIGMS R01 GM111324](https://reporter.nih.gov/search/?projectNumber=R01GM111324) ($1.88M; PIs: Sexton, Brochhausen). Studies how the organization and team structure of Level I trauma centers affect patient outcomes. The project built the [Early Warning System Scores Ontology](https://doi.org/10.1186/s13326-023-00295-7) and the CAFE trauma center data service.
 
-[NIH/NIGMS R01 GM111324](https://reporter.nih.gov/search/?projectNumber=R01GM111324) ($1.88M; PIs: Sexton, Brochhausen). Studies organizational and team-structure features that drive outcomes at Level I trauma centers. Embeds ontology development ([Early Warning System Scores Ontology](https://doi.org/10.1186/s13326-023-00295-7), CAFE trauma center data service) as core infrastructure.
+### Risk stratification in heart failure
 
-### Sociotechnical Framework for Risk Stratification in CHF
+NIH/NINR R21 NR021063 ($407K; PI: Williams). A sociotechnical framework for more equitable care for African Americans with congestive heart failure.
 
-[NIH NINR R21NR021063](https://reporter.nih.gov/) ($407K; PI: Williams). Developing a sociotechnical framework for equitable care delivery in African Americans with congestive heart failure.
+### Exploratory work
 
-### Health Sciences Innovation & Entrepreneurship (HSIE) Training Program
+- **Auditable AI for clinical trials.** With [amotivv](https://amotivv.com), exploring tamper-evident records for AI-assisted trial enrollment.
+- **Venous waveform monitoring.** Peripheral venous pressure signals to detect hemorrhage and dehydration. The technology is licensed to [Baxter International](https://www.baxter.com/).
 
-[NIH/NCATS T32 TR004918](https://reporter.nih.gov/) ($948K; PI: Sexton). A translational training program housed at UAMS, handed off to the next PI team as the lab's center of gravity shifts to Vanderbilt.
+### Past programs
 
----
-
-## Exploratory & Emerging Work
-
-- **Rockefeller Bellagio Center EOI** — Multimodal AI and global healthcare workforce training.
-- **Auditable AI memory infrastructure** — Joint exploration with [amotivv](https://amotivv.com) on Memory Pod Fabric (MPF) for cryptographically auditable AI-assisted clinical trial enrollment, targeting the LITES Network.
-- **Venous waveform monitoring** — Continuing translational program on peripheral venous pressure for hemorrhage and dehydration detection; technology licensed to [Baxter International](https://www.baxter.com/).
+- **Health Sciences Innovation and Entrepreneurship (HSIE) Training Program.** NIH/NCATS T32 TR004918 ($948K; PI: Sexton), based at UAMS and now led by a new PI team there.
 
 ---
 
-## Infrastructure & Tooling
-
-We build and maintain a set of internal tools used across lab projects:
-
-- **AI Literacy Scanning Skills** — Automated pipelines (ai-edu-scan, healthcare-ai-scan) that surface weekly peer-reviewed and preprint literature across AI-in-education and clinical AI.
-- **Granola-to-Obsidian Workflow** — A PKM skill connecting meeting intelligence to longitudinal research notes.
-- **ABLS AI Tutor Prompt Architecture** — A structured, versioned approach to clinical tutor design (currently at v8).
-- **Ontology assets** — Including the [Early Warning System Scores Ontology](https://doi.org/10.1186/s13326-023-00295-7) and the CAFE trauma center structural ontology.
-
----
-
-## Funding Partners
+## Funding
 
 - [ARPA-H](https://arpa-h.gov/)
 - [National Institutes of Health](https://www.nih.gov/) (NIGMS, NINR, NCATS, NLM)
 - [U.S. Department of Commerce](https://www.commerce.gov/)
 - [SAMHSA](https://www.samhsa.gov/)
-- [VentureWell](https://venturewell.org/)
-- [NSF Digital Health Study Section](https://www.nsf.gov/)
 
-See the full list on the [Publications](/publications/) and [Partners](/partners/) pages.
+---
+
+## Working with us
+
+We work with medical societies, health systems, companies and academic groups on projects where there is a real clinical need and AI can help. If that's you, [get in touch](/contact/).

@@ -1,5 +1,6 @@
 ---
 title: "News & Media"
+description: "News, talks and highlights from the KEV.AI Lab at Vanderbilt."
 date: 2026-04-18
 draft: false
 ---
@@ -51,7 +52,7 @@ Kev Sexton delivers invited talk on "Wearables for dehydration and hemorrhage."
 ### Invited Talks
 - ATLS Global Symposium — "Enhancing Trauma Education in Resource-Limited Settings through AI-based Virtual Patients" (March 2025)
 - AMIA Clinical Informatics Workshop — "Increasing diversity: underrepresented medical specialties in clinical informatics" (May 2025)
-- Selig Symposium for Surgical Artificial Intelligence, Medical College of Wisconsin — "From scalpel to silicon" (2024; recurring thread)
+- Selig Symposium for Surgical Artificial Intelligence, Medical College of Wisconsin — "From scalpel to silicon" (2024)
 
 ---
 
@@ -61,20 +62,7 @@ Kev Sexton delivers invited talk on "Wearables for dehydration and hemorrhage."
 - **October 2024** — K. Sexton joins Vanderbilt as the inaugural Helen and Nicholas Abumrad Director of Innovation and Vice Chair for Innovation.
 - **September 2024** — ARPA-H award officially begins.
 - **NIH T32 TR004918** (HSIE Training Program) renewed — $948K, PI: K. Sexton.
-- K. Obstein named **Assistant Dean for Simulation in Medical Education** and Director of [CELA](https://medschool.vanderbilt.edu/).
-- K. Obstein named **Innovator of the Year**, Vanderbilt University Medical Center (2023).
-
----
-
-## Media & External Coverage
-
-*This section will be populated as coverage accumulates. For media inquiries, see the [Contact page](/contact/).*
-
-### Podcasts
-- BioVentures Podcast (recorded)
-
-### Articles & Interviews
-- Coverage of SchoolMe's adaptive learning platform (forthcoming)
+- K. Obstein named **Assistant Dean for Simulation in Medical Education** and Director of CELA.
 
 ---
 
@@ -82,7 +70,6 @@ Kev Sexton delivers invited talk on "Wearables for dehydration and hemorrhage."
 
 A sampling of invited talks by lab members. Full lists on individual bio pages.
 
-- **SAGES 2025** — "Smart and Safe: Bringing AI on Board" (K. Sexton)
 - **University of Kentucky Department of Surgery Grand Rounds** — "Sewing together a career in surgery and entrepreneurship" (K. Sexton, 2024)
 - **Fuel Healthtech Accelerator** — "Healthtech Enterprise Sales" (K. Sexton, 2023, 2024)
 - **AR Conductor Healthcare Innovation Sprint** — "Introduction to healthcare innovation" (K. Sexton, annual since 2021)

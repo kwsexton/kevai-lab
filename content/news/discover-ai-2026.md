@@ -1,7 +1,9 @@
 ---
 title: "SchoolMe Takes 2nd Place at Discover AI 2026"
+description: "SchoolMe placed 2nd at the VALIANT Discover AI 2026 Demo Competition."
 date: 2026-04-18
 draft: false
+hideMeta: false
 ---
 
 SchoolMe earned **2nd place** at the [Vanderbilt Lab for Immersive AI Translation (VALIANT)](https://www.vanderbilt.edu/valiant/) Discover AI 2026 Demo Competition, presented by Annika Coleman and Logan Pasquariello.

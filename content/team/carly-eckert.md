@@ -1,5 +1,6 @@
 ---
 title: "Carly M. Eckert, MD, PhD, MPH"
+description: "Carly M. Eckert, MD, PhD, MPH: physician, epidemiologist and clinical informaticist focused on responsible AI."
 date: 2026-04-18
 draft: false
 ---
@@ -28,14 +29,14 @@ Carly has built, led, and scaled healthcare AI companies at every career stage:
 
 - **Co-Founder & Head of Innovation & Impact / Responsible AI, Avante** (2023 – present) — Product strategy, data governance, and responsible deployment of AI in healthcare.
 - **Executive VP & General Manager, [Olive AI](https://en.wikipedia.org/wiki/Olive_AI)** (2021 – 2023)
-- **Director of Clinical Informatics, [KenSci](https://www.providence.org/)** (2017 – 2021) — Acquired by Providence Health Systems.
+- **Director of Clinical Informatics, KenSci** (2017 – 2021) — Acquired by Providence Health Systems.
 - **Associate Medical Director for Catastrophic Injuries, [Washington State Department of Labor & Industries](https://lni.wa.gov/)** (2015 – 2017)
 
 She has served as co-organizer of **KDD Health Day**, [SIGKDD Data Science in Healthcare workshop](https://www.kdd.org/), and the **Symposium of AI for Good** — convening venues that shaped the responsible-AI-in-healthcare conversation.
 
 ### Recognition
 
-- **[VentureBeat Women in AI Award](https://venturebeat.com/)** — Responsibility & Ethics (2020)
+- **VentureBeat Women in AI Award** — Responsibility & Ethics (2020)
 - **Seattle Health Innovators Award**, finalist (2018)
 - Alpha Omega Alpha (2008)
 
@@ -53,13 +54,13 @@ Carly's scholarly work has advanced three intersecting areas:
 
 ### Selected Publications
 
-- Eckert CM. [Adapting Trauma Outcome Prediction Models to Individual Facilities using Transfer Learning.](https://www.proquest.com/) University of Washington; 2023. *(Doctoral dissertation)*
+- Eckert CM. Adapting Trauma Outcome Prediction Models to Individual Facilities using Transfer Learning. University of Washington; 2023. *(Doctoral dissertation)*
 - Ahmad MA, Eckert CM. [Show Your Work: Responsible Model Reporting in Health Care Artificial Intelligence.](https://pubmed.ncbi.nlm.nih.gov/37149388/) *Surgical Clinics of North America*. 2023.
-- Lammers DT, Eckert CM, Ahmad MA, Bingham JR, Eckert MJ. [A surgeon's guide to machine learning.](https://pubmed.ncbi.nlm.nih.gov/) *Annals of Surgery Open*. 2021.
-- Ahmad MA, Eckert C, Allen C, Kumar V, Hu J, Teredesai A. [Fairness in healthcare AI.](https://ieeexplore.ieee.org/) IEEE ICHI, 2021.
-- Ahmad MA, Teredesai A, Eckert C. [Fairness, accountability, transparency in AI at scale: Lessons from national programs.](https://dl.acm.org/) *FAccT*, 2020.
-- Ahmad MA, Patel A, Eckert C, Kumar V, Teredesai A. [Fairness in machine learning for healthcare.](https://dl.acm.org/) *KDD*, 2020.
-- Ahmad MA, Eckert C, Teredesai A. [Interpretable machine learning in healthcare.](https://dl.acm.org/) *ACM-BCB*, 2018.
+- Lammers DT, Eckert CM, Ahmad MA, Bingham JR, Eckert MJ. A surgeon's guide to machine learning. *Annals of Surgery Open*. 2021.
+- Ahmad MA, Eckert C, Allen C, Kumar V, Hu J, Teredesai A. Fairness in healthcare AI. IEEE ICHI, 2021.
+- Ahmad MA, Teredesai A, Eckert C. Fairness, accountability, transparency in AI at scale: Lessons from national programs. *FAccT*, 2020.
+- Ahmad MA, Patel A, Eckert C, Kumar V, Teredesai A. Fairness in machine learning for healthcare. *KDD*, 2020.
+- Ahmad MA, Eckert C, Teredesai A. Interpretable machine learning in healthcare. *ACM-BCB*, 2018.
 
 ### Editorial Leadership
 

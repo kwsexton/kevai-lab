@@ -1,5 +1,6 @@
 ---
 title: "Team"
+description: "The KEV.AI Lab team: clinicians and engineers at Vanderbilt who build and test medical AI."
 date: 2026-04-18
 draft: false
 ---
