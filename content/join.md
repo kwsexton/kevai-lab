@@ -34,7 +34,7 @@ At UAMS, Kev built a multidisciplinary research team in which medical students a
 We host postdoctoral scholars on a project basis — typically in ontology engineering, AI evaluation, or surgical informatics. Funding comes from lab grants when a project has it.
 
 ### Industry Partners & Collaborators
-See [Working with us](/research/ represent a medical society, health system, or healthcare technology company interested in collaborating on AI-in-education or AI-for-registries work, please reach out.
+See [Working with us](/research/#working-with-us). If you represent a medical society, health system, or healthcare technology company interested in collaborating on AI-in-education or AI-for-registries work, please reach out.
 
 ---
 
