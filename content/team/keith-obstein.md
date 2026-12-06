@@ -1,16 +1,17 @@
 ---
 title: "Keith L. Obstein, MD, MPH"
+description: "Keith L. Obstein, MD, MPH: gastroenterologist, STORM Lab director and Head of Education at SchoolMe."
 date: 2026-04-18
 draft: false
 ---
 
 **Head of Education, [SchoolMe](https://schoolme.me)**
 Assistant Dean for Simulation in Medical Education, [Vanderbilt University Medical Center](https://www.vumc.org/)
-Director, [Center for Experiential Learning and Assessment (CELA)](https://medschool.vanderbilt.edu/)
+Director, Center for Experiential Learning and Assessment (CELA)
 Professor of Medicine and Professor of Mechanical Engineering, Vanderbilt University
 Director, [Science and Technology of Robotics in Medicine (STORM) Lab USA](https://www.storm-lab.org/)
 
-[ORCID: 0000-0001-8654-7290](https://orcid.org/0000-0001-8654-7290) • [LinkedIn](https://www.linkedin.com/in/keith-obstein-md-mph/) • [STORM Lab](https://www.storm-lab.org/) • [Vanderbilt Profile](https://www.vumc.org/)
+[ORCID: 0000-0001-8654-7290](https://orcid.org/0000-0001-8654-7290) • [LinkedIn](https://www.linkedin.com/in/keith-obstein-md-mph/) • [STORM Lab](https://www.storm-lab.org/)
 
 ---
 
@@ -20,7 +21,7 @@ Keith Obstein is a gastroenterologist, medical device inventor, and medical educ
 
 As Director of the **STORM Lab**, Keith leads one of the world's premier programs in robotic and magnetic endoscopy. His team developed the [magnetic flexible endoscope](https://pubmed.ncbi.nlm.nih.gov/40493944/) — a first-in-human technology for performing colonoscopy without traditional insertion, designed to make the procedure more acceptable, accessible, and safer for patients, especially those with inflammatory bowel disease.
 
-As **Director of CELA** and **Assistant Dean for Simulation in Medical Education**, Keith oversees Vanderbilt's enterprise simulation infrastructure — the operational backbone for trauma-related educational programs including [ATLS](https://www.facs.org/quality-programs/trauma/education/atls/), [ASSET](https://www.facs.org/), and multidisciplinary acute care, surgical, and trauma courses across the health system.
+As **Director of CELA** and **Assistant Dean for Simulation in Medical Education**, Keith oversees Vanderbilt's enterprise simulation infrastructure — the operational backbone for trauma-related educational programs including [ATLS](https://www.facs.org/quality-programs/trauma/education/atls/), ASSET, and multidisciplinary acute care, surgical, and trauma courses across the health system.
 
 ---
 

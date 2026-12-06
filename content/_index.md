@@ -1,55 +1,41 @@
 ---
 title: "KEV.AI Lab"
+description: "KEV.AI Lab at Vanderbilt builds and tests AI for medical education and clinical data, so clinicians can trust what it tells them."
 date: 2026-04-18
 draft: false
 ---
 
-<div style="text-align:center; margin: 2rem 0 2.5rem;">
-  <img src="/img/kev-ai-lockup-horizontal-dark.png" alt="KEV.AI Lab" style="max-width: 560px; width: 100%; border-radius: 8px;">
-</div>
+## Medical AI is easy to demo and hard to trust
 
-## What We Do
+The KEV.AI Lab at [Vanderbilt University Medical Center](https://www.vumc.org/) works on that gap. We capture how expert clinicians think, build AI tools around it, and then test whether the tools still get it right with new patients and new learners.
 
-Medical AI is easy to demo and hard to trust. The KEV.AI Lab works the gap in between.
+We work in two areas:
 
-We acquire expert clinical knowledge, represent it in ways machines can reason over, and validate that the systems we build preserve what the experts meant. That work spans two frontiers:
-
-- **Medical education** — AI tutors, simulators, and adaptive learning systems that transmit clinical expertise at scale.
-- **Clinical knowledge extraction** — validated AI pipelines that turn unstructured electronic health record data into research-grade evidence.
-
-Across both, the commitment is the same: AI systems for medicine must be rigorous, auditable, and worthy of the patients and learners who depend on them.
+- **Medical education.** AI tutors and case-based simulations that teach clinical judgment, and studies of whether learners actually learn it.
+- **Clinical data.** AI that pulls registry-grade data out of the medical record, checked against expert chart review.
 
 ---
 
-## A Lab of Builders
+## Start here
 
-KEV.AI is not a typical academic lab. Every member is a working clinician, engineer, or operator who has **shipped products**, **founded companies**, or **built enterprise systems** in healthcare. We believe the sharpest insights about AI in medicine come from contact with real users, real data, and real regulatory environments — not from theory alone.
-
-See the [Team →](/team/)
-
----
-
-## Explore
-
-- [About the Lab](/about/)
-- [Research](/research/)
-- [Team](/team/)
-- [Publications](/publications/)
-- [News & Media](/news/)
-- [Partners & Collaborators](/partners/)
-- [Join Us](/join/)
-- [Contact](/contact/)
+- **Clinicians and surgeons.** Kev is writing *Surgical Productivity*, a practical, evidence-graded book for surgeons. [Get updates on the book →](/book/)
+- **Collaborators and partners.** See [what we work on](/research/) and [how to start a project](/contact/).
+- **Students, residents and fellows.** See [how to join the lab](/join/).
+- **Media and event organizers.** See [speaking and media](/contact/#media-and-speaking).
 
 ---
 
 ## Latest
 
-- **SchoolMe launches** — the lab's AI-powered medical education spin-out went live on November 17, 2026 — [schoolme.me](https://schoolme.me)
-- **Logan Pasquariello places top 10 at MS3 2026** — "AI-Based Educational Tool for Military Surgical Readiness" accepted to *BMJ Military Health* — [read more](/news/ms3-military-surgical-2026/)
-- **SchoolMe places 2nd at Discover AI 2026** — Annika Coleman and Logan Pasquariello earn Certificate of Achievement at VALIANT Demo Competition — [full story](/news/discover-ai-2026/)
-- **ARPA-H Democratized AI-Guided Chart Abstraction** platform (BRIM Analytics) — [project page](/research/#brim-analytics)
-- **Rockefeller Bellagio Center EOI** submitted on multimodal AI and global healthcare workforce training
+- **February 2027.** Kev gives the keynote at the [Digital Health Summit 2027](https://learntelehealth.org/dhs27/) in Nashville. [More news →](/news/)
+- **November 2026.** SchoolMe, the lab's medical education spin-out, launched publicly. [schoolme.me](https://schoolme.me)
+- **May 2026.** Logan Pasquariello's abstract on an AI tool for military surgical readiness placed in the top 10 at MS3 2026 and was accepted to *BMJ Military Health*. [Read more](/news/ms3-military-surgical-2026/)
+- **April 2026.** SchoolMe placed 2nd at VALIANT's Discover AI 2026 Demo Competition. [Full story](/news/discover-ai-2026/)
 
 ---
 
-*Vanderbilt University Medical Center • Nashville, TN*
+## Who we are
+
+The lab is small and practical. Its senior members are clinicians and engineers who have built and run real systems in healthcare, from company products to enterprise EHR integrations, and its trainees learn by building alongside them. [Meet the team →](/team/)
+
+*Section of Surgical Sciences and Department of Biomedical Informatics, Vanderbilt University Medical Center, Nashville, TN*

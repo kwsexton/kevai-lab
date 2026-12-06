@@ -1,56 +1,49 @@
 ---
 title: "About the KEV.AI Lab"
+description: "What the KEV.AI Lab at Vanderbilt works on, how we work, and why it matters for patients and learners."
 date: 2026-04-18
 draft: false
 ---
 
 ## Mission
 
-The **KEV.AI Lab** — *Knowledge Engineering & Validation for AI* — advances the infrastructure that makes medical AI trustworthy.
+KEV.AI stands for *Knowledge Engineering and Validation for AI*. We work on what makes medical AI trustworthy.
 
-We believe the hardest problems in healthcare AI are not modeling problems. They are **knowledge problems**: how to acquire expert judgment, how to represent it without distortion, how to verify it survives the passage from expert to algorithm to clinical use, and how to keep it aligned as the system scales.
+In our experience, the hardest problems in healthcare AI aren't about the model. They're about the knowledge inside it:
 
----
-
-## Intellectual Lineage
-
-Knowledge engineering has a long history in medicine. The term traces back to [Edward Feigenbaum's work at Stanford](https://en.wikipedia.org/wiki/Knowledge_engineering) and the original medical expert system, [MYCIN](https://en.wikipedia.org/wiki/Mycin), developed in the 1970s to support clinical decision-making in infectious disease. That tradition — acquiring expert knowledge, encoding it in computable form, and validating it against ground truth — is the intellectual backbone of our lab.
-
-Modern large language models have transformed what's possible, but the core challenge has not changed. AI systems for medicine still require:
-
-1. **Knowledge acquisition** — eliciting and structuring what experts actually know.
-2. **Knowledge representation** — encoding that expertise in ways machines can reason with.
-3. **Knowledge validation** — verifying that deployed systems preserve expert judgment across new cases, new contexts, and new users.
-
-Vanderbilt has genuine heritage in this space, from its [Department of Biomedical Informatics](https://www.vumc.org/dbmi/) to its long history of clinical decision support research. KEV.AI builds on that lineage and extends it to the era of foundation models.
+1. **Capturing it.** Getting down what expert clinicians actually know and how they decide.
+2. **Representing it.** Putting that expertise in a form software can use without distorting it.
+3. **Checking it.** Testing whether a deployed system still makes expert-level calls on new cases, in new settings, with new users.
 
 ---
 
-## Approach
+## Where this comes from
 
-We are a lab of **builder-scholars**. Our members ship products, file patents, found companies, and negotiate enterprise contracts — and we believe that direct experience of building deployable systems is what distinguishes useful research from performative research.
-
-Our methodology braids three strands:
-
-- **Implementation science** — studying what makes AI interventions take root (or fail to) inside real clinical workflows.
-- **Ontology and semantic interoperability** — building the representational scaffolds that make clinical knowledge computable across systems.
-- **Validation at scale** — designing evaluation frameworks that move beyond benchmark performance to measure real-world fidelity, fairness, and safety.
+Medicine has worked on this problem for fifty years, starting with Stanford's [MYCIN](https://en.wikipedia.org/wiki/Mycin) expert system in the 1970s. Large language models changed what's possible, but not the core job: capture expert knowledge, represent it faithfully, and check it against reality. Vanderbilt's [Department of Biomedical Informatics](https://www.vumc.org/dbmi/) has a long record in clinical decision support, and we build on it.
 
 ---
 
-## Why This Work Matters
+## How we work
 
-Medical AI is expanding faster than the infrastructure to trust it. Systems are being deployed before their knowledge bases are audited, before their outputs are validated against expert consensus, and before their failure modes are understood. The cost of that gap is borne by patients and learners.
+We build the tools we study. Lab members have shipped products, filed patents, started companies and run enterprise health IT, and we think that experience makes the research more useful. Our work draws on three disciplines:
 
-KEV.AI exists to close that gap — not as critics from the sidelines, but as builders working in the same pipelines and tools the field is actually using.
+- **Implementation science.** Why AI tools take hold in real clinical workflows, or don't.
+- **Ontologies and interoperability.** Shared definitions that let clinical knowledge move between systems.
+- **Validation.** Tests that go beyond benchmark scores to measure accuracy, fairness and safety in real use.
 
 ---
 
-## Lab Leadership
+## Why it matters
 
-**[Kevin W. Sexton, MD, FACS](/team/kevin-sexton/)** — Director. Inaugural Helen and Nicholas Abumrad Director of Innovation and Vice Chair for Innovation, Department of Surgery. Professor of Surgery and Biomedical Informatics.
+AI is reaching clinics and classrooms faster than the methods to check it. Systems go live before anyone has audited what they know, compared their answers to expert consensus, or learned how they fail. Patients and learners carry that risk. We want to close the gap by working inside the same tools and pipelines the field is using.
 
-Also see the [full team →](/team/)
+---
+
+## Lab leadership
+
+**[Kevin W. Sexton, MD, FACS](/team/kevin-sexton/)**, Director. Inaugural Helen and Nicholas Abumrad Director of Innovation and Vice Chair for Innovation, Department of Surgery. Professor of Surgery and Biomedical Informatics.
+
+[Meet the full team →](/team/)
 
 ---
 

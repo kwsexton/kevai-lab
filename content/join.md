@@ -1,5 +1,6 @@
 ---
 title: "Join Us"
+description: "How students, residents, fellows, postdocs and partners can work with the KEV.AI Lab at Vanderbilt."
 date: 2026-04-18
 draft: false
 ---
@@ -27,13 +28,13 @@ We especially welcome **clinician-scientists**, **clinical informatics fellows**
 Vanderbilt's [Clinical Informatics Fellowship](https://www.vumc.org/dbmi/training-programs/clinical-informatics-fellowship) and [Biomedical Informatics PhD program](https://www.vumc.org/dbmi/) are outstanding training pathways, and the lab takes fellows and graduate students working at the intersection of surgical informatics and AI.
 
 ### Medical Students & Residents
-Kev Sexton directs the **Multidisciplinary Research Team** in the Division of Surgical Research, which for years has produced 100+ student/resident manuscripts annually. The lab continues this mentorship model at Vanderbilt — reach out if you are a medical student or resident interested in AI in surgery, surgical education, or clinical informatics research.
+At UAMS, Kev built a multidisciplinary research team in which medical students and residents led their own manuscripts. The lab carries that mentorship model to Vanderbilt. Reach out if you are a medical student or resident interested in AI in surgery, surgical education or clinical informatics research.
 
 ### Postdoctoral Fellows
-We host postdoctoral scholars on a project basis — typically in ontology engineering, AI evaluation, or surgical informatics. Funding is available through lab grants and T32 training slots where eligible.
+We host postdoctoral scholars on a project basis — typically in ontology engineering, AI evaluation, or surgical informatics. Funding comes from lab grants when a project has it.
 
 ### Industry Partners & Collaborators
-See the [Partners](/partners/) page. If you represent a medical society, health system, or healthcare technology company interested in collaborating on AI-in-education or AI-for-registries work, please reach out.
+See [Working with us](/research/ represent a medical society, health system, or healthcare technology company interested in collaborating on AI-in-education or AI-for-registries work, please reach out.
 
 ---
 
@@ -62,7 +63,7 @@ This lab is probably not the right fit for people who:
 - Prefer single-institution academic work without industry or entrepreneurial collaboration.
 - Are looking for pure bench science without an implementation or deployment component.
 
-If either column describes you accurately, we'll both do better work by being honest about it up front.
+Whichever list fits you, we'll both do better work by being honest about it up front.
 
 ---
 

@@ -1,60 +1,32 @@
 ---
 title: "Contact"
+description: "How to reach the KEV.AI Lab and Kevin W. Sexton, MD, FACS, for research, partnerships, SchoolMe, speaking and media."
 date: 2026-04-18
 draft: false
 ---
 
----
-
-## General Inquiries
-
-**Kevin W. Sexton, MD, FACS**
-Director, KEV.AI Lab
-kevin.sexton@vumc.org
+The best way to reach the lab is email to **Kevin W. Sexton, MD, FACS**, Director, at **kevin.sexton@vumc.org**. Put your topic in the subject line.
 
 ---
 
-## By Topic
+## By topic
 
-### Research collaborations, grants, and academic partnerships
-kevin.sexton@vumc.org
+- **Research collaborations, grants and partnerships:** kevin.sexton@vumc.org. See [our research](/research/) first.
+- **Students, residents, fellows and postdocs:** read [Join the lab](/join/), then email kevin.sexton@vumc.org.
+- **SchoolMe (the medical education platform):** kevin@schoolme.me or [schoolme.me](https://schoolme.me).
+- **The book:** [Get updates on *Surgical Productivity*](/book/).
 
-### SchoolMe (medical education AI platform)
-kevin@schoolme.me
-[schoolme.me](https://schoolme.me)
+### Media and speaking {#media-and-speaking}
 
-### Media & speaking engagements
-kevin.sexton@vumc.org
-
-### Trainee inquiries and joining the lab
-See [Join Us](/join/), then email kevin.sexton@vumc.org
+For interviews, keynotes and grand rounds, email kevin.sexton@vumc.org with the date, audience and topic. Recent talks are listed on the [News](/news/) page.
 
 ---
 
-## Mailing Address
+## Profiles
 
-KEV.AI Lab
-Vanderbilt University Medical Center
-Section of Surgical Sciences
-Nashville, Tennessee
+- Kev Sexton: [LinkedIn](https://www.linkedin.com/in/kwsexton/) • [Substack](https://substack.com/@kevinsexton) • [Google Scholar](https://scholar.google.com/citations?user=5xh98oIAAAAJ&hl=en&inst=747703087653483262) • [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Sexton+KW) • [ORCID](https://orcid.org/0000-0002-1460-9867)
+- Keith Obstein: [LinkedIn](https://www.linkedin.com/in/keith-obstein-md-mph/) • [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Obstein+KL) • [ORCID](https://orcid.org/0000-0001-8654-7290) • [STORM Lab](https://www.storm-lab.org/)
+- Carly Eckert: [LinkedIn](https://www.linkedin.com/in/carlyeckert-md/) • [Google Scholar](https://scholar.google.com/citations?user=lpHPAmcAAAAJ&hl=en&inst=747703087653483262) • [ORCID](https://orcid.org/0009-0008-2720-4587)
+- Adria Abella Villafranca: [LinkedIn](https://www.linkedin.com/in/adria-abella-villafranca-4a1071120/) • [ORCID](https://orcid.org/0000-0003-1503-2163)
 
----
-
-## Lab Members
-
-- [Kevin W. Sexton, MD, FACS](/team/kevin-sexton/) — kevin.sexton@vumc.org
-- [Keith L. Obstein, MD, MPH](/team/keith-obstein/)
-- [Carly M. Eckert, MD, PhD, MPH](/team/carly-eckert/)
-- [Adria Abella Villafranca](/team/adria-abella-villafranca/)
-
----
-
-## Social & Professional Profiles
-
-- Kev Sexton — [LinkedIn](https://www.linkedin.com/in/kwsexton/) • [ORCID](https://orcid.org/0000-0002-1460-9867) • [Google Scholar](https://scholar.google.com/citations?user=5xh98oIAAAAJ&hl=en&inst=747703087653483262) • [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Sexton+KW) • [Substack](https://substack.com/@kevinsexton)
-- Keith Obstein — [LinkedIn](https://www.linkedin.com/in/keith-obstein-md-mph/) • [ORCID](https://orcid.org/0000-0001-8654-7290) • [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Obstein+KL) • [STORM Lab](https://www.storm-lab.org/)
-- Adria Abella Villafranca — [ORCID](https://orcid.org/0000-0003-1503-2163)
-
----
-
-[← Back to home](/)
+*KEV.AI Lab, Section of Surgical Sciences, Vanderbilt University Medical Center, Nashville, Tennessee*

@@ -1,7 +1,9 @@
 ---
 title: "Top-10 Abstract at MS3 2026 — AI Platform for Military Surgical Readiness"
+description: "An AI training tool for military surgical readiness placed in the top 10 at MS3 2026."
 date: 2026-05-08
 draft: false
+hideMeta: false
 ---
 
 Logan Pasquariello presented original research at the [Military Surgical Skills Symposium (MS3)](https://www.admst.org/events/ms3), hosted by the Association for Defense Medical Studies and Training (ADMST). The abstract placed in the **top 10** at the conference and has been accepted for publication in **BMJ Military Health**.

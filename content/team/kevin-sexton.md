@@ -1,5 +1,6 @@
 ---
 title: "Kevin W. Sexton, MD, FACS"
+description: "Kevin W. Sexton, MD, FACS: trauma surgeon, clinical informaticist and Director of the KEV.AI Lab at Vanderbilt University Medical Center."
 date: 2026-04-18
 draft: false
 ---
@@ -14,13 +15,24 @@ kevin.sexton@vumc.org • [LinkedIn](https://www.linkedin.com/in/kwsexton/) • 
 
 ---
 
+Kev is a trauma and acute care surgeon and a board-certified clinical informaticist. He directs the KEV.AI Lab at Vanderbilt, leads innovation for the Department of Surgery, and runs SchoolMe, an AI medical education company spun out of the lab.
+
+**Working on now**
+- ***Surgical Productivity***, a practical, evidence-graded book for surgeons. [Get updates →](/book/)
+- **SchoolMe**, which launched publicly in November 2026. [schoolme.me](https://schoolme.me)
+- **AI-guided chart abstraction** for clinical registries, with BRIM Analytics and ARPA-H. [Project page](/research/#brim-analytics)
+
+Upcoming: keynote at the [Digital Health Summit 2027](https://learntelehealth.org/dhs27/), Nashville, February 23, 2027.
+
+---
+
 ## Bio
 
 Kevin Sexton is a trauma and acute care surgeon, board-certified clinical informaticist, and healthcare AI entrepreneur. He directs the KEV.AI Lab at VUMC, where he leads research at the intersection of surgery, clinical informatics, and artificial intelligence, and serves as Vice Chair for Innovation in the Department of Surgery.
 
 As CEO of SchoolMe, he builds adaptive AI-powered learning platforms for medical education. SchoolMe is licensed from VUMC and is the translational outlet for the lab's AI-in-education research.
 
-Kev moved to Vanderbilt in October 2024 to scale this work at one of the top academic medical centers in the United States. Before VUMC, he served as Associate Chief Medical Informatics Officer at the [University of Arkansas for Medical Sciences](https://uams.edu/), where his portfolio covered innovation, research, entrepreneurship, and all enterprise EMR integrations and software negotiations — including Doximity's first Epic Dialer integration. He subsequently served as President and Director of [BioVentures LLC](https://bioventures.uams.edu/), the UAMS technology transfer office.
+Kev moved to Vanderbilt in October 2024 to scale this work. Before VUMC, he served as Associate Chief Medical Informatics Officer at the [University of Arkansas for Medical Sciences](https://uams.edu/), where his portfolio covered innovation, research, entrepreneurship, and all enterprise EMR integrations and software negotiations — including Doximity's first Epic Dialer integration. He subsequently served as President and Director of [BioVentures LLC](https://bioventures.uams.edu/), the UAMS technology transfer office.
 
 ---
 
@@ -28,7 +40,7 @@ Kev moved to Vanderbilt in October 2024 to scale this work at one of the top aca
 
 Kev has a track record of building and exiting deep-tech healthcare companies:
 
-- **[CredenceHealth](https://www.prnewswire.com/news-releases/midas-healthcare-solutions-acquires-credencehealth-215195041.html)** — Predictive software for surgical complications. Commercialized as Midas+ Live™, acquired by [Xerox/ACS](https://www.news.xerox.com/).
+- **[CredenceHealth](https://www.prnewswire.com/news-releases/midas-healthcare-solutions-acquires-credencehealth-215195041.html)** — Predictive software for surgical complications. Commercialized as Midas+ Live™ and acquired by Xerox.
 - **Venous Waveform Monitoring** — Novel peripheral venous pressure monitoring technology. Licensed to [Baxter International](https://www.baxter.com/).
 - **[SchoolMe](https://schoolme.me)** — AI-powered adaptive learning for medical education.
 
@@ -41,8 +53,8 @@ Named inventor on **17 issued and pending patents** spanning medical devices, di
 **$35M+ in federally funded research** as PI or Co-PI, including:
 
 - [ARPA-H](https://arpa-h.gov/) — Democratized, AI-Guided Chart Abstraction Platform ($1.98M; Co-I)
-- [NIH NIGMS R01 GM111324](https://reporter.nih.gov/) — Trauma Institutional Priorities and Teams for Outcome Efficacy ($1.88M; MPI)
-- [NIH NCATS T32 TR004918](https://reporter.nih.gov/) — Health Sciences Innovation & Entrepreneurship Training Program ($948K; PI)
+- [NIH NIGMS R01 GM111324](https://reporter.nih.gov/search/?projectNumber=R01GM111324) — Trauma Institutional Priorities and Teams for Outcome Efficacy ($1.88M; MPI)
+- NIH NCATS T32 TR004918 — Health Sciences Innovation & Entrepreneurship Training Program ($948K; PI)
 - [U.S. Department of Commerce](https://www.commerce.gov/) — Arkansas Collaborative for Technological and Innovative Venture Equality (ACTIVE, $3.75M; PI)
 - Prior PI/Co-PI roles with SAMHSA, HRSA, DOD, and NIH NCATS totaling $30M+
 
@@ -59,7 +71,7 @@ Full publication list on [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Sexton+K
 
 ### Board Certification
 - [American Board of Surgery](https://www.absurgery.org/) (2016 – present)
-- [American Board of Preventive Medicine — Clinical Informatics subspecialty](https://www.theabpm.org/) (2021 – present) *(held by fewer than 5% of surgeons nationally)*
+- [American Board of Preventive Medicine — Clinical Informatics subspecialty](https://www.theabpm.org/) (2021 – present)
 
 ### Epic
 - Epic-certified Physician Builder
